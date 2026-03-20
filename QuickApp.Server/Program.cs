@@ -3,6 +3,7 @@
 // Templates: www.ebenmonney.com/templates
 // (c) 2024 www.ebenmonney.com/mit-license
 // ---------------------------------------
+// day 2 them comments in Program.cs 
 
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
